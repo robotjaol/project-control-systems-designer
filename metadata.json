@@ -1,0 +1,6 @@
+{
+  "name": "Control Systems Designer",
+  "description": "A MATLAB/Simulink-inspired browser-based control systems engineering, simulation, analysis, and code compilation workstation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
